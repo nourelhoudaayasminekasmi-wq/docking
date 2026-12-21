@@ -29,12 +29,17 @@ Boîte centrée en (90,58 ; 56,18 ; 25,89), taille 20 x 20 x 20 Å, exhaustivit�
 Larotrectinib (référence)
 O[C@H]1CCN(C1)C(=O)Nc1cnn2c1nc(cc2)N1CCC[C@@H]1c1cc(F)ccc1F
 
+Analogue 1 (OH remplacé par NH2)
+N[C@H]1CCN(C1)C(=O)Nc1cnn2c1nc(cc2)N1CCC[C@@H]1c1cc(F)ccc1F
+
 Analogue 2 (OH -> CH2OH)
 OC[C@H]1CCN(C1)C(=O)Nc1cnn2c1nc(cc2)N1CCC[C@@H]1c1cc(F)ccc1F
 
 Analogue 4 (NH2 sur le noyau pyrazolo-pyrimidine)
 O[C@H]1CCN(C1)C(=O)Nc1c(N)nn2c1nc(cc2)N1CCC[C@@H]1c1cc(F)ccc1F
 
-Les SMILES des analogues 1 et 5 se trouvent dans le fichier smiles.sdf de leur dossier (analogue1_Nh2 et analogue_methyl_difluorophenyl).
+Analogue 5 (méthyle sur le noyau difluorophényle)
+O[C@H]1CCN(C1)C(=O)Nc1cnn2c1nc(cc2)N1CCC[C@@H]1c1cc(F)c(C)cc1F
+
 
 L’analogue 3 (diol) était prévu mais n’a pas été docké.
