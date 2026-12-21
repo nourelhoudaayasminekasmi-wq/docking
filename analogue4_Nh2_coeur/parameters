@@ -1,0 +1,7 @@
+Date: Thu 17 Dec 2026 15:42:49 
+Ligand: C1CN(C2C=CN3C(=C(NC(N4C[C@@H](O)CC4)=O)C(=N3)N)N=2)[C@@H](C2C=C(F)C=CC=2F)C1
+Method: Vina
+Target: TRKA_clean.pdb
+Sampling exhaustivity: 16
+Box size: 20 20 20
+Box center: 90.58 56.18 25.89

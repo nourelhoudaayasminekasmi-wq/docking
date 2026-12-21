@@ -1,0 +1,7 @@
+Date: Thu 17 Dec 2026 10:05:44 
+Ligand: O=C(N1C[C@@H](CO)CC1)Nc1c2[n](ccc(n2)N2[C@@H](c3c(F)ccc(F)c3)CCC2)nc1
+Method: Vina
+Target: TRKA_clean.pdb
+Sampling exhaustivity: 16
+Box size: 20 20 20
+Box center: 90.58 56.18 25.89

@@ -1,0 +1,7 @@
+Date: Thu 17 Dec 2026 01:25:20 
+Ligand: CC(OC1NN=C(NC2C(Cl)=CN=C(N[C@H](C3C=CC(F)=CN=3)C)N=2)C=1)C
+Method: Vina
+Target: TRKA_clean.pdb
+Sampling exhaustivity: 16
+Box size: 20 20 20
+Box center: 90.58 56.18 25.89
